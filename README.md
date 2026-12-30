@@ -112,7 +112,7 @@ This section showcases the interactive dashboard views, highlighting overall emp
 ### Sales Department
 ![Sales Dashboard](Screenshots/screenshot4.PNG)
 
-## 9. Learning Outcomes
+## Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -124,7 +124,7 @@ Through this project, I gained practical experience in:
 - Analysing employee attrition and identifying business trends.
 - Presenting data-driven insights through business intelligence reporting.
 
-## 10. Conclusion
+## Conclusion
 
 This project demonstrates how Microsoft Power BI can be used to transform raw employee records into meaningful business insights.
 
